@@ -14,7 +14,8 @@ This project demonstrates basic authentication page navigation using plain HTML.
 
 - Navigation using anchor tags
 - Simple authentication flow simulation
-- No CSS or JavaScript used
+- Enhanced using css and bootstrap
+- Added Style.css File For generic style 
 
 ## How to Run
 
